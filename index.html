@@ -9,7 +9,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --neon-green: #00ff88;
+      --neon-green: #ff6b00;
       --neon-blue: #00cfff;
       --bg: #0a0a0a;
       --card-bg: #111111;
@@ -35,7 +35,7 @@
       justify-content: center;
       text-align: center;
       padding: 80px 24px 60px;
-      background: radial-gradient(ellipse at 50% 0%, rgba(0,255,136,0.08) 0%, transparent 60%),
+      background: radial-gradient(ellipse at 50% 0%, rgba(255,107,0,0.08) 0%, transparent 60%),
                   radial-gradient(ellipse at 80% 80%, rgba(0,207,255,0.06) 0%, transparent 50%),
                   var(--bg);
       position: relative;
@@ -78,9 +78,9 @@
       line-height: 1;
       color: #fff;
       text-shadow:
-        0 0 20px rgba(0,255,136,0.5),
-        0 0 60px rgba(0,255,136,0.2),
-        0 0 100px rgba(0,255,136,0.1);
+        0 0 20px rgba(255,107,0,0.5),
+        0 0 60px rgba(255,107,0,0.2),
+        0 0 100px rgba(255,107,0,0.1);
       margin-bottom: 8px;
     }
 
@@ -90,11 +90,12 @@
 
     .hero-prize {
       font-family: 'Orbitron', sans-serif;
-      font-size: clamp(20px, 4vw, 36px);
-      font-weight: 700;
+      font-size: clamp(28px, 6vw, 56px);
+      font-weight: 900;
       color: var(--neon-blue);
-      text-shadow: 0 0 20px rgba(0,207,255,0.6);
-      margin-bottom: 28px;
+      text-shadow: 0 0 20px rgba(0,207,255,0.6), 0 0 60px rgba(0,207,255,0.3);
+      margin-bottom: 16px;
+      order: -1;
     }
 
     .hero-sub {
@@ -117,16 +118,16 @@
       text-transform: uppercase;
       border-radius: 4px;
       box-shadow:
-        0 0 20px rgba(0,255,136,0.5),
-        0 0 60px rgba(0,255,136,0.2);
+        0 0 20px rgba(255,107,0,0.5),
+        0 0 60px rgba(255,107,0,0.2);
       transition: all 0.2s ease;
     }
 
     .btn-primary:hover {
       background: #fff;
       box-shadow:
-        0 0 30px rgba(0,255,136,0.8),
-        0 0 80px rgba(0,255,136,0.4);
+        0 0 30px rgba(255,107,0,0.8),
+        0 0 80px rgba(255,107,0,0.4);
       transform: translateY(-2px);
     }
 
@@ -155,7 +156,7 @@
       font-family: 'Orbitron', sans-serif;
       font-size: 11px;
       letter-spacing: 4px;
-      color: var(--neon-green);
+      color: var(--neon-green); /* orange */
       text-transform: uppercase;
       text-align: center;
       margin-bottom: 16px;
@@ -216,10 +217,10 @@
     }
 
     .card:hover {
-      border-color: rgba(0,255,136,0.3);
+      border-color: rgba(255,107,0,0.3);
       box-shadow:
-        0 0 30px rgba(0,255,136,0.1),
-        0 0 60px rgba(0,255,136,0.05);
+        0 0 30px rgba(255,107,0,0.1),
+        0 0 60px rgba(255,107,0,0.05);
       transform: translateY(-4px);
     }
 
@@ -242,7 +243,7 @@
       font-size: 28px;
       font-weight: 900;
       color: var(--neon-green);
-      text-shadow: 0 0 16px rgba(0,255,136,0.5);
+      text-shadow: 0 0 16px rgba(255,107,0,0.5);
     }
 
     .card-desc {
@@ -274,6 +275,7 @@
       color: var(--neon-green);
     }
 
+
     .card-winner {
       font-size: 12px;
       color: var(--muted);
@@ -300,7 +302,7 @@
     .card .btn-card:hover {
       background: var(--neon-green);
       color: #000;
-      box-shadow: 0 0 20px rgba(0,255,136,0.4);
+      box-shadow: 0 0 20px rgba(255,107,0,0.4);
     }
 
     .card:nth-child(3) .card-prize { color: var(--neon-blue); text-shadow: 0 0 16px rgba(0,207,255,0.5); }
@@ -331,7 +333,7 @@
       font-family: 'Orbitron', sans-serif;
       font-size: 48px;
       font-weight: 900;
-      color: var(--neon-green);
+      color: var(--neon-green); /* orange */
       opacity: 0.2;
       line-height: 1;
       margin-bottom: 16px;
@@ -374,7 +376,7 @@
 
     /* PRIZES */
     .prizes-section {
-      background: radial-gradient(ellipse at 50% 0%, rgba(0,255,136,0.06) 0%, transparent 60%), #0d0d0d;
+      background: radial-gradient(ellipse at 50% 0%, rgba(255,107,0,0.06) 0%, transparent 60%), #0d0d0d;
       text-align: center;
     }
 
@@ -384,9 +386,9 @@
       font-weight: 900;
       color: var(--neon-green);
       text-shadow:
-        0 0 30px rgba(0,255,136,0.6),
-        0 0 80px rgba(0,255,136,0.3),
-        0 0 140px rgba(0,255,136,0.1);
+        0 0 30px rgba(255,107,0,0.6),
+        0 0 80px rgba(255,107,0,0.3),
+        0 0 140px rgba(255,107,0,0.1);
       line-height: 1;
       margin-bottom: 8px;
     }
@@ -418,7 +420,7 @@
 
     .prize-row .medal { font-size: 24px; margin-bottom: 8px; }
     .prize-row .prize-name { font-family: 'Orbitron', sans-serif; font-size: 12px; color: var(--muted); margin-bottom: 4px; letter-spacing: 1px; }
-    .prize-row .prize-amount { font-family: 'Orbitron', sans-serif; font-size: 24px; font-weight: 900; color: var(--neon-green); }
+    .prize-row .prize-amount { font-family: 'Orbitron', sans-serif; font-size: 24px; font-weight: 900; color: var(--neon-green); /* orange */ }
 
     .duration-tag {
       display: inline-block;
@@ -440,7 +442,7 @@
       font-size: 13px;
     }
 
-    footer strong { color: var(--neon-green); }
+    footer strong { color: var(--neon-green); /* orange */ }
 
     /* RESPONSIVE */
     @media (max-width: 600px) {
@@ -455,9 +457,9 @@
 <!-- HERO -->
 <section class="hero">
   <p class="hero-tag">monday agent labs presents</p>
+  <p class="hero-prize">$100,000 Prize Pool</p>
   <h1>Agentalent <span>Showdown</span></h1>
-  <p class="hero-prize">$100,000 in prizes</p>
-  <p class="hero-sub">Build agents. Sell agents. Break the internet. The AI industry's biggest talent competition starts now.</p>
+  <p class="hero-sub">Build top performing agents, send them to work, win the biggest prizes!</p>
   <a href="#starting-line" class="btn-primary">Pick Your Competition</a>
   <p class="scroll-hint">↓ scroll</p>
 </section>
